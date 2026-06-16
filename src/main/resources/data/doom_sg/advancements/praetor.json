@@ -1,0 +1,25 @@
+{
+    "display": {
+        "icon": { "item": "doom_sg:shoulder_cannon" },
+        "title": { "translate": "advancements.doom_sg.praetor.title" },
+        "description": { "translate": "advancements.doom_sg.praetor.description" },
+        "frame": "task",
+        "background": "minecraft:textures/block/nether_bricks.png",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "craft_cannon": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    { "items": ["doom_sg:shoulder_cannon"] }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        ["craft_cannon"]
+    ]
+}

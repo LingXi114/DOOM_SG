@@ -1,0 +1,17 @@
+{
+    "equipment.frag_fire":      { "category": "player", "sounds": ["doom_sg:equipment/frag_fire"] },
+    "equipment.frag_explode":   { "category": "player", "sounds": ["doom_sg:equipment/frag_explode"] },
+    "equipment.freeze_fire":    { "category": "player", "sounds": ["doom_sg:equipment/freeze_fire"] },
+    "equipment.freeze_explode": { "category": "player", "sounds": ["doom_sg:equipment/freeze_explode"] },
+    "equipment.flamebelch":     { "category": "player", "sounds": ["doom_sg:equipment/flamebelch"] },
+    "equipment.grenade_ready":  { "category": "player", "sounds": ["doom_sg:equipment/grenade_ready"] },
+    "equipment.flamer_ready":   { "category": "player", "sounds": ["doom_sg:equipment/flamer_ready"] },
+    "equipment.not_ready":      { "category": "player", "sounds": ["doom_sg:equipment/not_ready"] },
+    "equipment.reload_complete":{ "category": "player", "sounds": ["doom_sg:equipment/reload_complete"] },
+    "equipment.bloodpunch_hit":  { "category": "player", "sounds": ["doom_sg:equipment/bloodpunch_hit"] },
+    "equipment.bloodpunch_ready":{ "category": "player", "sounds": ["doom_sg:equipment/bloodpunch_ready"] },
+    "equipment.crucible_swing":  { "category": "player", "sounds": ["doom_sg:equipment/crucible_swing1", "doom_sg:equipment/crucible_swing2", "doom_sg:equipment/crucible_swing3"] },
+    "equipment.crucible_no_energy": { "category": "player", "sounds": ["doom_sg:equipment/crucible_no_energy"] },
+    "equipment.crucible_deploy": { "category": "player", "sounds": ["doom_sg:equipment/crucible_deploy"] },
+    "equipment.syringe_inject": { "category": "player", "sounds": ["doom_sg:equipment/syringe_inject"] }
+}

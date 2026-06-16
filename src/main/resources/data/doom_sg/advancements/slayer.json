@@ -1,0 +1,20 @@
+{
+    "parent": "doom_sg:praetor",
+    "display": {
+        "icon": { "item": "doom_sg:shoulder_cannon" },
+        "title": { "translate": "advancements.doom_sg.slayer.title" },
+        "description": { "translate": "advancements.doom_sg.slayer.description" },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "max_tier": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "requirements": [
+        ["max_tier"]
+    ]
+}

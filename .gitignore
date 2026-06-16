@@ -1,0 +1,32 @@
+# Build output
+build/
+out/
+run/
+logs/
+
+# Gradle
+.gradle/
+# (gradle-wrapper.jar not committed; run `gradle wrapper` or build via IntelliJ)
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.settings/
+.classpath
+.project
+bin/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Built jars and build logs
+build/libs/
+build_log*.txt
+build_out.txt
