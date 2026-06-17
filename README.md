@@ -30,8 +30,7 @@
 
 ## 音效与贴图
 - **音效**:直接从 DOOM Eternal 武器包扣出的 `.ogg`(frag/freeze/flamebelch/爆炸等),已在 `assets/doom_sg/sounds/`。
-- **贴图**:Gmod 用的是 `.vtf` 格式,MC 不能直接用。所以肩炮**暂用原版火焰弹贴图占位**,GUI 用代码绘制(无需贴图)。
-  想要真 DOOM 贴图需把 `.vtf` 转成 `.png` 再放到 `assets/doom_sg/textures/item/`,这步可以后续做。
+- **贴图**:用的是 DOOM Eternal的肩炮外观。
 
 ---
 
